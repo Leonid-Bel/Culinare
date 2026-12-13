@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Project"
+        android:theme="@style/Theme.CulinaryGuide">
+
+
+        <activity android:name=".MainMenuActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".AuthorActivity" android:exported="false" />
+        <activity android:name=".CountryListActivity" android:exported="false" />
+        <activity android:name=".DishListActivity" android:exported="false" />
+        <activity android:name=".FavoritesActivity" android:exported="false" />
+    </application>
+</manifest>

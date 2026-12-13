@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Кулинарный гид</string>
+
+
+    <string name="main_title">Кулинарный гид</string>
+    <string name="btn_countries">Выбрать страну</string>
+    <string name="btn_favorites">Избранное</string>
+
+
+    <string name="author_title">Индивидуальный проект на тему\n«Кулинарный гид по национальным блюдам»</string>
+    <string name="author_discipline">по дисциплине «МДК.01.03. Разработка мобильных приложений»</string>
+    <string name="author_student">Проект подготовил студент\nБелов Леонид Дмитриевич\nгруппы 408-ИС-23</string>
+    <string name="author_supervisor">Руководитель проекта:\nКусков Фёдор Витальевич</string>
+    <string name="btn_back">Назад</string>
+
+
+    <string name="country_title">Выберите страну</string>
+    <string name="country_italy">Италия</string>
+    <string name="country_japan">Япония</string>
+    <string name="country_france">Франция</string>
+    <string name="country_mexico">Мексика</string>
+    <string name="country_russia">Россия</string>
+
+
+    <string name="dishes_empty">Пока нет блюд</string>
+    <string name="favorites_title">Избранное</string>
+    <string name="favorites_empty">Пока ничего не добавлено</string>
+
+
+    <string-array name="italy_dishes">
+        <item>Пицца Маргарита</item>
+        <item>Паста Карбонара</item>
+        <item>Лазанья</item>
+    </string-array>
+    <string-array name="italy_descriptions">
+        <item>Классическая неаполитанская пицца с томатами и моцареллой</item>
+        <item>Паста с беконом, яйцом и сыром пармезан</item>
+        <item>Слоёная запеканка с мясным соусом и сыром</item>
+    </string-array>
+
+    <string-array name="japan_dishes">
+        <item>Суши</item>
+        <item>Рамен</item>
+        <item>Тэмпура</item>
+    </string-array>
+    <string-array name="japan_descriptions">
+        <item>Рис с сырой рыбой и водорослями нори</item>
+        <item>Пшеничная лапша в бульоне с мясом и яйцом</item>
+        <item>Обжаренные в кляре морепродукты и овощи</item>
+    </string-array>
+
+    <string-array name="france_dishes">
+        <item>Круассан</item>
+        <item>Луковый суп</item>
+        <item>Рататуй</item>
+    </string-array>
+    <string-array name="france_descriptions">
+        <item>Слоёный рогалик из дрожжевого теста с маслом</item>
+        <item>Суп с карамелизированным луком и сыром</item>
+        <item>Овощное рагу из баклажанов, кабачков и томатов</item>
+    </string-array>
+
+    <string-array name="mexico_dishes">
+        <item>Тако</item>
+        <item>Буррито</item>
+        <item>Гуакамоле</item>
+    </string-array>
+    <string-array name="mexico_descriptions">
+        <item>Кукурузная лепёшка с мясом и овощами</item>
+        <item>Пшеничная лепёшка с начинкой из мяса и фасоли</item>
+        <item>Пюре из авокадо с лаймом и специями</item>
+    </string-array>
+
+    <string-array name="russia_dishes">
+        <item>Пельмени</item>
+        <item>Борщ</item>
+        <item>Блины</item>
+    </string-array>
+    <string-array name="russia_descriptions">
+        <item>Тесто с мясной начинкой, отварное в воде</item>
+        <item>Свёкольный суп с капустой и сметаной</item>
+        <item>Тонкие лепёшки из жидкого теста</item>
+    </string-array>
+</resources>
